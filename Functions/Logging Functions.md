@@ -1,4 +1,3 @@
-## Log Functions
 This section contains functions to manage logging in scripts. The functions allow you to log stdout, stderr, and other messages.
 
 |Name|Description|Arguments|
