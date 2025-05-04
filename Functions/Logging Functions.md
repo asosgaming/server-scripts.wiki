@@ -2,29 +2,29 @@ This section contains functions to manage logging in scripts. The functions allo
 
 ### Error (stderr)
 ---
-${\color{#008aac}Function}{\color{#ffffff}:}$
-${\color{#c0b300}Log}{\color{#ffffff}:}{\color{#c0b300}Error}$  
-${\color{#008aac}Description}{\color{#ffffff}:}$
-${\color{#168046}Log\ an\ error\ message.}$  
-${\color{#008aac}Arguments}{\color{#ffffff}:}$
-${\color{#9f790f}2> >(Log:Error)}$  
-${\color{#008aac}Usage}{\color{#ffffff}:}$  
+${\color{#008aac}\text{Function}\color{#ffffff}\text{:}}$
+${\color{#c0b300}\text{Log}\color{#ffffff}\text{:}\color{#c0b300}\text{Error}}$  
+${\color{#008aac}\text{Description}\color{#ffffff}\text{:}}$
+${\color{#168046}\text{Log an error message.}}$  
+${\color{#008aac}\text{Arguments}\color{#ffffff}\text{:}}$  
+${\color{#008aac}\text{Usage}\color{#ffffff}\text{:}}$  
+&nbsp;&nbsp;&nbsp;&nbsp;${\text{command }\color{#9f790f}\text{> >(Log:Output) 2> >(Log:Error)}}$  
 ### Info
 ---
-${\color{#008aac}Function}{\color{#ffffff}:}$
-${\color{#c0b300}Log}{\color{#ffffff}:}{\color{#c0b300}Info}$  
-${\color{#008aac}Description}{\color{#ffffff}:}$
-${\color{#168046}Log\ informational\ messages.}$  
-${\color{#008aac}Arguments}{\color{#ffffff}:}$
-${\color{#ffffff}<}{\color{#9f790f}message}{\color{#ffffff}>}$  
-${\color{#008aac}Usage}{\color{#ffffff}:}$  
+${\color{#008aac}\text{Function}\color{#ffffff}\text{:}}$
+${\color{#c0b300}\text{Log}\color{#ffffff}\text{:}\color{#c0b300}\text{Info}}$  
+${\color{#008aac}\text{Description}\color{#ffffff}\text{:}}$
+${\color{#168046}\text{Log informational messages.}}$  
+${\color{#008aac}\text{Arguments}\color{#ffffff}\text{:}}$
+${\color{#ffffff}\text{<}\color{#9f790f}\text{message}\color{#ffffff}\text{>}}$  
+${\color{#008aac}\text{Usage}\color{#ffffff}\text{:}}$  
 ### Output (stdout)
 ---
-${\color{#008aac}Function}{\color{#ffffff}:}$
-${\color{#c0b300}Log}{\color{#ffffff}:}{\color{#c0b300}Output}$  
-${\color{#008aac}Description}{\color{#ffffff}:}$
-${\color{#168046}Log\ standard\ output\ messages.}$  
-${\color{#008aac}Arguments}{\color{#ffffff}:}$
-${\color{#9f790f}> >(Log:Output)}$  
-${\color{#008aac}Usage}{\color{#ffffff}:}$  
+${\color{#008aac}\text{Function}\color{#ffffff}\text{:}}$
+${\color{#c0b300}\text{Log}\color{#ffffff}\text{:}\color{#c0b300}\text{Output}}$  
+${\color{#008aac}\text{Description}\color{#ffffff}\text{:}}$
+${\color{#168046}\text{Log standard output messages.}}$  
+${\color{#008aac}\text{Arguments}\color{#ffffff}\text{:}}$  
+${\color{#008aac}\text{Usage}\color{#ffffff}\text{:}}$  
+&nbsp;&nbsp;&nbsp;&nbsp;${\text{command }\color{#9f790f}\text{> >(Log:Output)}}$  
 
