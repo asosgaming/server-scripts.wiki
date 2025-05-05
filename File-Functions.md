@@ -443,11 +443,9 @@ ${\color{#ffffff}\text{<}\color{#9f790f}\text{file path}\color{#ffffff}\text{>}}
 ${\color{#008aac}\text{Usage}\color{#ffffff}\text{:}}$  
 ### If Writable
 ---
-```bash
 ${\color{#008aac}\text{Function}\color{#ffffff}\text{:}}$
 ${\color{#1d68e1}\text{File}\color{#ffffff}\text{:}\color{#1d68e1}\text{Writable}}$  
 ${\color{#008aac}\text{Description}\color{#ffffff}\text{:}}$
 ${\color{#168046}\text{Check if a file is writable.}}$  
 ${\color{#008aac}\text{Arguments}\color{#ffffff}\text{:}}$
 ${\color{#ffffff}\text{<}\color{#9f790f}\text{file path}\color{#ffffff}\text{>}}$
-```
